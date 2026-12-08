@@ -1,98 +1,52 @@
-# 👋 Hi, I'm Daksh Rana
+<div align="center">
 
-🚀 Aspiring Full-Stack Developer | MERN Stack | Java Programmer  
-🎓 Student at **Chitkara University**  
-💡 Problem Solver | Hackathon & Codethon Participant  
+# Daksh Rana
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=8B949E&center=true&vCenter=true&width=420&lines=Full-Stack+Developer;MERN+%C2%B7+Java+%C2%B7+DSA;Turning+ideas+into+working+products" alt="Typing intro" />
 
-## 🧑‍💻 About Me
+<br/>
 
-I'm a passionate developer who loves building **real-world applications** using modern web technologies.  
-From **Java logic building** to **full-stack MERN projects**, I enjoy turning ideas into working products.
+<a href="https://github.com/dakshrana724"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/daksh-rana/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://instagram.com/daksh7452"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
-- 🔭 Currently working on **full-stack MERN applications**
-- 🌱 Improving **DSA, Java, and system-level logic**
-- 🏆 Participant in **SIH 2025** & multiple **Codethons**
-- 🎯 Goal: Become a **professional freelance & full-stack developer**
+</div>
 
----
+<br/>
 
-## 🛠️ Tech Stack
+```js
+const daksh = {
+  studying:   "Chitkara University",
+  building:   "full-stack MERN apps",
+  sharpening: ["DSA", "Java", "system-level logic"],
+  proud_of:   ["SIH 2025", "Codethons"],
+  goal:       "professional full-stack & freelance dev",
+};
+```
 
-### 💻 Programming Languages
-- C / C++
-- JavaScript (ES6+)
-- Java
-  
-### 🌐 Frontend
-- HTML5
-- CSS3
-- Tailwind CSS
-- React.js
-- GSAP (Animations)
+<br/>
 
-### 🔙 Backend
-- Node.js
-- Express.js
-- REST APIs
+### Stack
 
-### 🗄️ Database
-- MongoDB
+<div align="center">
 
-### ⚙️ Tools & Platforms
-- Git & GitHub
-- VS Code
-- Postman
-- Linux (Basics)
+<img src="https://skillicons.dev/icons?i=c,cpp,java,js&perline=8" alt="Languages" />
+<br/>
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,react&perline=8" alt="Frontend" />
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&perline=8" alt="Backend" />
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&perline=8" alt="Tools" />
 
----
+</div>
 
-## 🚀 Projects
+<br/>
 
-### 🌍 Wanderer – Travelling Website (MERN Stack)
-**Tech:** MongoDB, Express, React, Node  
-- Full-stack travel agency website
-- User-friendly UI for destinations & bookings
-- Backend APIs for data handling
-- Hosted & structured like a real startup product
 
----
+<br/>
 
-### ⚛️ React Projects
-- ✅ Password Generator (Hooks: `useState`, `useEffect`, `useCallback`, `useRef`)
-- 🌦️ Weather Application
-- 📝 To-Do List App
-- 📱 Responsive Navbar & UI Components
-- 🎨 Animated UI using GSAP
--   K72 Fully responsive animated website
+<div align="center">
 
----
+<sub><i>"The world is neutral ground, it's all about your perception."</i></sub>
 
-### 🧠 C / C++ Programs
-- Sorting Algorithms (Selection, Insertion, etc.)
-- STL usage (vector, sort, reverse, erase)
-- Recursion problems (Fibonacci, Power, Binary Conversion)
-- String & Array based logic problems
-- Competitive-style coding questions
-
----
-
-## 🏆 Achievements & Participation
-
-- 🥇 **Smart India Hackathon (SIH) 2025 – Participant**
-- 🧑‍💻 **Codethon Participant**
-- 📌 Built multiple academic & personal projects
-- 📈 Continuously improving problem-solving speed & logic
-
----
-
-## 📫 Connect With Me
-
-- GitHub: [@dakshrana724](https://github.com/dakshrana724)
-- LinkedIn: [https://www.linkedin.com/in/daksh-rana/]
-- Instagram: daksh7452
-
----
-
-⭐ *“The world is neutral ground ,it's all about your perception”*
+</div>
